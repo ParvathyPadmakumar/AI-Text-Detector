@@ -1,0 +1,11 @@
+# Add authorized sources and record access/license terms.
+datasets:
+  - id: RAID
+    path: data/raw/raid.csv
+    status: not_included
+  - id: M4
+    path: data/raw/m4.csv
+    status: not_included
+  - id: HC3_Plus
+    path: data/raw/hc3_plus.csv
+    status: not_included

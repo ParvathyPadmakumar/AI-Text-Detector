@@ -1,0 +1,12 @@
+encoder: microsoft/deberta-v3-base
+max_length: 512
+seed: 42
+epochs: 3
+batch_size: 4
+learning_rate: 0.00002
+dropout: 0.2
+threshold: 0.5
+calibration: none
+minimum_words: 40
+maximum_input_characters: 20000
+models: [A1, A2, A3, A4]
